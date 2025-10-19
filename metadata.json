@@ -1,0 +1,5 @@
+{
+  "name": "PlaceFest 26",
+  "description": "An application for the PlaceFest 26 music contest, featuring song submissions, live voting, and a comprehensive judging and admin panel for managing the competition from casting to the final vote.",
+  "requestFramePermissions": []
+}

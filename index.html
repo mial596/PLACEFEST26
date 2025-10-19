@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlaceFest 26</title>
+    
+    <link rel="icon" type="image/png" href="https://image2url.com/images/1760874985572-4d6ec72c-fdf2-41a7-a89e-00a3c67aa109.png" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "@auth0/auth0-react": "https://aistudiocdn.com/@auth0/auth0-react@^2.8.0"
+  }
+}
+</script>
+    
+    <script>
+      // Configure Tailwind CSS
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              display: ['Anton', 'sans-serif'], // For headings
+            },
+            colors: {
+              'infinite-night': '#101038',
+              'galaxea': '#2c3066',
+              'genie': '#454168',
+              'red-radish': '#f23a48',
+              'thalassophile': '#16b1e0',
+              'blue-bobbin': '#66b3cc',
+              'ginger-beer': '#bf8040',
+            },
+            animation: {
+              'infinite-scroll': 'infinite-scroll 40s linear infinite',
+            },
+            keyframes: {
+              'infinite-scroll': {
+                from: { transform: 'translateX(0)' },
+                to: { transform: 'translateX(-100%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    
+    <style>
+      body {
+        background-color: #101038;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #101038;
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: #454168;
+        border-radius: 10px;
+        border: 2px solid #101038;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background-color: #66b3cc;
+      }
+
+      .font-sans { font-family: 'Poppins', sans-serif; }
+      .font-display { font-family: 'Anton', 'sans-serif'; }
+      
+      .fade-in-up { animation: fade-in-up 0.6s ease-out forwards; }
+      @keyframes fade-in-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .fade-in { animation: fade-in 0.5s ease-in-out forwards; }
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .music-player-enter { animation: slide-up 0.5s ease-out forwards; }
+      @keyframes slide-up {
+        from { transform: translateY(100%); }
+        to { transform: translateY(0); }
+      }
+      .toast-enter { animation: slide-in-right 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both; }
+      @keyframes slide-in-right {
+        0% { transform: translateX(100px); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+      }
+      .prose p { margin-bottom: 1.25em; }
+      .prose-lg { font-size: 1.125rem; line-height: 1.75; }
+      .prose-invert { color: #d1d5db; }
+      .group:hover .animate-infinite-scroll { animation-play-state: paused; }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
